@@ -1,0 +1,128 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 480104 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (memory/allocation.inline.hpp:61), pid=13080, tid=0x00000000000018e4
+#
+# JRE version:  (8.0_462-b08) (build )
+# Java VM: OpenJDK 64-Bit Server VM (25.462-b08 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000002108dacd000):  JavaThread "Unknown thread" [_thread_in_vm, id=6372, stack(0x000000c073f00000,0x000000c074000000)]
+
+Stack: [0x000000c073f00000,0x000000c074000000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x000002108dacd000 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=6372, stack(0x000000c073f00000,0x000000c074000000)]
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+heap address: 0x00000000f8000000, size: 128 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7ac870000 - 0x00007ff7ac8b6000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\bin\java.exe
+0x00007ffd2f780000 - 0x00007ffd2f9e8000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffd2de10000 - 0x00007ffd2ded9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffd2cc30000 - 0x00007ffd2d028000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffd2f680000 - 0x00007ffd2f734000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffd2ee40000 - 0x00007ffd2eee9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffd2e8d0000 - 0x00007ffd2e976000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffd2ed20000 - 0x00007ffd2ee38000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffd2e590000 - 0x00007ffd2e757000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffd2d190000 - 0x00007ffd2d1b7000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffd2eef0000 - 0x00007ffd2ef1b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffd2d1c0000 - 0x00007ffd2d2ec000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffd2d030000 - 0x00007ffd2d0d3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffd2c960000 - 0x00007ffd2caab000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffd11500000 - 0x00007ffd11794000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7019_none_3e06ffa0e335b8a8\COMCTL32.dll
+0x00007ffd2d870000 - 0x00007ffd2d8a1000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffcf1b40000 - 0x00007ffcf1b55000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\jre\bin\vcruntime140.dll
+0x00007ffcd8850000 - 0x00007ffcd88eb000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\jre\bin\msvcp140.dll
+0x0000000075e40000 - 0x000000007669d000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\jre\bin\server\jvm.dll
+0x00007ffd2d610000 - 0x00007ffd2d618000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffd22600000 - 0x00007ffd22635000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffd2b2b0000 - 0x00007ffd2b2bb000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffd21880000 - 0x00007ffd2188a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffd2d9a0000 - 0x00007ffd2da14000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffd2b690000 - 0x00007ffd2b6ab000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffcf7030000 - 0x00007ffcf7040000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\jre\bin\verify.dll
+0x00007ffced5f0000 - 0x00007ffced61b000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\jre\bin\java.dll
+0x00007ffceb670000 - 0x00007ffceb688000 	C:\Users\sreed\.jdks\corretto-1.8.0_462\jre\bin\zip.dll
+
+VM Arguments:
+jvm_args: -Xmx128m 
+java_command: org.apache.spark.launcher.Main org.apache.spark.deploy.SparkSubmit --conf spark.app.name=pyspark --conf spark.master=local[*] --conf spark.driver.host=localhost --conf spark.default.parallelism=1 pyspark-shell
+java_class_path (initial): C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\activation-1.1.1.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\aircompressor-0.21.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\algebra_2.12-2.0.1.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\annotations-17.0.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\antlr-runtime-3.5.2.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\antlr4-runtime-4.8.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\aopalliance-repackaged-2.6.1.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\arpack-2.2.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\arpack_combined_all-0.1.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\arrow-format-2.0.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\arrow-memory-core-2.0.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\arrow-memory-netty-2.0.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\arrow-vector-2.0.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\audience-annotations-0.5.0.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\automaton-1.11-8.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\avro-1.10.2.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\avro-ipc-1.10.2.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\avro-mapred-1.10.2.jar;C:\Users\sreed\IdeaProjects\untitled\.venv\Lib\site-packages\pyspark\bin\..\jars\bla
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\Users\sreed\.jdks\corretto-1.8.0_462
+PATH=C:\Users\sreed\IdeaProjects\untitled\.venv\Scripts;C:\Program Files\Amazon Corretto\jdk1.8.0_472\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\app\client\sreed\product\19.0.0\client_1\bin;C:\OraHome_1\jdk\jre\bin\classic;C:\OraHome_1\jdk\jre\bin;C:\OraHome_1\jdk\jre\bin\client;C:\OraHome_1\jlib;C:\OraHome_1\bin;C:\OraHome_1\jre\1.4.2\bin\client;C:\OraHome_1\jre\1.4.2\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\dotnet\;C:\Program Files\PuTTY\;C:\Program Files\dotnet\;C:\Program Files\Java\jdk-20\bin;C:\Users\sreed\AppData\Local\Microsoft\WindowsApps;C:\Users\sreed\AppData\Local\Programs\Microsoft VS Code\bin;
+USERNAME=sreed
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 11 , 64 bit Build 26100 (10.0.26100.7019)
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 140 stepping 1, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 8104744k(695400k free), swap 16296744k(9076k free)
+
+vm_info: OpenJDK 64-Bit Server VM (25.462-b08) for windows-amd64 JRE (1.8.0_462-b08), built on Jul 10 2025 21:31:50 by "Administrator" with MS VC++ 15.9 (VS2017)
+
+time: Thu Dec 11 22:15:33 2025
+timezone: India Standard Time
+elapsed time: 3.167626 seconds (0d 0h 0m 3s)
+
